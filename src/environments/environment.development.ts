@@ -8,5 +8,5 @@ Gabriel Morejón
 export const environment = {
   production: false,
   //apiURL: 'http://localhost:5000/api/v1' // Por si se carga la app en el puerto no-SSL
-  apiURL: 'https://localhost:5443/api/v1'
+  apiURL: 'https://localhost:3543/api/v1'
 };

@@ -1,0 +1,37 @@
+<div class="row justify-content-center">
+  <div class="col-12 col-lg-8 col-xl-6">
+    <div class="card border-0 shadow-sm rounded-4">
+      <div class="card-body p-4 p-md-5">
+        <h3 class="fw-bold mb-4">Mi perfil</h3>
+
+        <div *ngIf="loading" class="text-muted">Cargando...</div>
+
+        <div *ngIf="!loading && profile">
+          <div class="mb-3">
+            <label class="form-label text-muted">Nombre</label>
+            <div class="fw-semibold">{{ profile.nombre }}</div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label text-muted">Correo</label>
+            <div class="fw-semibold">{{ profile.email }}</div>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label text-muted">Estado</label>
+            <div>
+              <span class="badge" [class.bg-success]="profile.estado" [class.bg-secondary]="!profile.estado">
+                {{ profile.estado ? 'Activo' : 'Inactivo' }}
+              </span>
+            </div>
+          </div>
+
+          <div class="mb-0">
+            <label class="form-label text-muted">Rol</label>
+            <div class="fw-semibold">{{ profile.rol?.nombre || 'Sin rol' }}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
