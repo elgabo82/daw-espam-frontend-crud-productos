@@ -31,6 +31,8 @@ export class TokenService {
 
   hasRole(roles: string[]): boolean {
     const user = this.getUser();
+    const roleName = user?.rol?.nombre
+    console.log(user?.rol);
     return !!user?.rol?.nombre && roles.includes(user.rol.nombre);
   }
 }

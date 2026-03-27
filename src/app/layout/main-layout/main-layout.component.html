@@ -28,6 +28,10 @@
         <li class="nav-item" *ngIf="hasRole(['admin','editor'])">
           <a class="nav-link" routerLink="/productos" routerLinkActive="active">Productos</a>
         </li>
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/perfil" routerLinkActive="active">Perfil</a>
+          <a class="list-group-item list-group-item-action" routerLink="/perfil" data-bs-dismiss="offcanvas">Perfil</a>
+        </li>
       </ul>
 
       <div class="d-flex align-items-center gap-3 text-white">

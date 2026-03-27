@@ -13,7 +13,7 @@ export interface LoginRequest {
 export interface LoginResponse {
   ok: boolean;
   mensaje: string;
-  data: {
+  datos: {
     usuario: User;
     token: string;
   };

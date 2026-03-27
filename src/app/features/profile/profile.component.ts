@@ -1,7 +1,6 @@
 import { Component, OnInit, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { AuthService } from '../../core/services/auth.service';
-import { TokenService } from '../../core/services/token.service';
 import { showError } from '../../shared/utils/alerts';
 
 @Component({
@@ -12,10 +11,9 @@ import { showError } from '../../shared/utils/alerts';
 })
 export class ProfileComponent implements OnInit {
   private authService = inject(AuthService);
-  private tokenService = inject(TokenService);
 
+  user: any = null;
   loading = false;
-  profile: any = this.tokenService.getUser();
 
   ngOnInit(): void {
     this.loadProfile();
@@ -24,8 +22,8 @@ export class ProfileComponent implements OnInit {
   loadProfile(): void {
     this.loading = true;
     this.authService.profile().subscribe({
-      next: (res: any) => {
-        this.profile = res?.data || this.profile;
+      next: (res) => {
+        this.user = res;
         this.loading = false;
       },
       error: () => {

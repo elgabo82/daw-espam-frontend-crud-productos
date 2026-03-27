@@ -7,5 +7,6 @@ Gabriel Morejón
 
 export const environment = {
   production: true,
-  apiURL: 'https://localhost:3543/api/v1'
+  apiURL: 'http://localhost:5000/api/v1'
+  //apiURL: 'http://localhost:3543/api/v1'
 };

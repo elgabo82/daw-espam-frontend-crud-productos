@@ -2,7 +2,7 @@
 Interface: Roles
 */
 
-export interface Role {
+export interface Rol {
   id: number;
   nombre: string;
   descripcion?: string;
